@@ -34,34 +34,35 @@
   </header>
 
   <main class="container">
-    <!-- Spotlight & Draw Controls -->
-    <section class="spotlight-panel">
-      <div class="current-draw">
-        <div class="spotlight-img-wrap" id="spotlightImgWrap">
-          <span class="spotlight-placeholder">⭐</span>
-        </div>
-        <div class="spotlight-info">
-          <span class="letter-pill" id="spotlightLetter">READY</span>
-          <h2 class="spotlight-title" id="spotlightName">Press "Draw Random Tile" to begin!</h2>
-          <div class="action-box" id="spotlightAction">
-            Fun classroom action prompts will appear here on each draw.
+    <div class="game-layout">
+      <!-- Spotlight & Draw Controls -->
+      <section class="spotlight-panel">
+        <div class="current-draw">
+          <div class="spotlight-img-wrap" id="spotlightImgWrap">
+            <span class="spotlight-placeholder">⭐</span>
+          </div>
+          <div class="spotlight-info">
+            <span class="letter-pill" id="spotlightLetter">READY</span>
+            <h2 class="spotlight-title" id="spotlightName">Press "Draw Random Tile" to begin!</h2>
+            <div class="action-box" id="spotlightAction">
+              Fun classroom action prompts will appear here on each draw.
+            </div>
           </div>
         </div>
-      </div>
-
-      <div class="draw-controls">
-        <div class="draw-main-row">
-          <span class="remaining-badge" id="remainingBadge">50 / 50 left</span>
-          <button class="btn btn-primary draw-btn-lg" id="drawBtn">🎲 Draw Random Tile</button>
+        <div class="draw-controls">
+          <div class="draw-main-row">
+            <span class="remaining-badge" id="remainingBadge">50 / 50 left</span>
+            <button class="btn btn-primary draw-btn-lg" id="drawBtn">🎲 Draw Random Tile</button>
+          </div>
+          <div class="history-strip" id="historyStrip">
+            <span class="history-label">Last Called:</span>
+          </div>
         </div>
-        <div class="history-strip" id="historyStrip">
-          <span class="history-label">Last Called:</span>
-        </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- 5x10 Caller Grid -->
-    <section class="board-grid" id="boardGrid" aria-label="5 by 10 JESUS Bingo Caller Grid"></section>
+      <!-- 5x10 Caller Grid -->
+      <section class="board-grid" id="boardGrid" aria-label="5 by 10 JESUS Bingo Caller Grid"></section>
+    </div>
   </main>
 
   <div class="tile-reveal-backdrop" id="tileRevealBackdrop" aria-hidden="true">
