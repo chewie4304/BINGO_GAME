@@ -6,8 +6,8 @@
 // ============================================================================
 
 window.BINGO_CONFIG = {
-  SUPABASE_URL: "",
-  SUPABASE_ANON_KEY: "",
+  SUPABASE_URL: "https://pnpudjetvfshnmysynmn.supabase.co",
+  SUPABASE_ANON_KEY: "sb_publishable_CK3fzHD8pQ8CiO8UBs0P6w_lI5dyK5k",
   GAME_ID: "default-christmas-jesus",
   THEME_SLUG: "christmas-jesus"
 };

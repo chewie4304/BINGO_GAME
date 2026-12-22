@@ -108,7 +108,7 @@
   async function loadActions() {
     if (!state.supabase) return;
     const { data, error } = await state.supabase
-      .from("actions")
+      .from("bingo_actions")
       .select("text, is_quiet_friendly");
     if (!error && data && data.length > 0) {
       state.actions = data;
@@ -129,7 +129,7 @@
     if (state.supabase) {
       const gameId = window.BINGO_CONFIG.GAME_ID || "default-christmas-jesus";
       const { data, error } = await state.supabase
-        .from("games")
+        .from("bingo_games")
         .select("called_tile_codes, quiet_mode")
         .eq("id", gameId)
         .maybeSingle();
@@ -154,7 +154,7 @@
 
     if (state.supabase) {
       const gameId = window.BINGO_CONFIG.GAME_ID || "default-christmas-jesus";
-      await state.supabase.from("games").upsert({
+      await state.supabase.from("bingo_games").upsert({
         id: gameId,
         theme_slug: window.BINGO_CONFIG.THEME_SLUG || "christmas-jesus",
         called_tile_codes: state.calledCodes,
@@ -371,7 +371,7 @@
 
     if (state.supabase) {
       const gameId = window.BINGO_CONFIG.GAME_ID || "default-christmas-jesus";
-      await state.supabase.from("cards").delete().eq("game_id", gameId);
+      await state.supabase.from("bingo_cards").delete().eq("game_id", gameId);
 
       const rows = cards.map((c) => ({
         game_id: gameId,
@@ -381,7 +381,7 @@
 
       // Insert in chunks of 50
       for (let i = 0; i < rows.length; i += 50) {
-        await state.supabase.from("cards").insert(rows.slice(i, i + 50));
+        await state.supabase.from("bingo_cards").insert(rows.slice(i, i + 50));
       }
     }
   }
@@ -537,7 +537,7 @@
     if (state.supabase) {
       const gameId = window.BINGO_CONFIG.GAME_ID || "default-christmas-jesus";
       const { data } = await state.supabase
-        .from("cards")
+        .from("bingo_cards")
         .select("card_number, grid")
         .eq("game_id", gameId)
         .eq("card_number", num)
