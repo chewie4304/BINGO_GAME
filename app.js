@@ -49,6 +49,12 @@
   const spotlightLetter = document.getElementById("spotlightLetter");
   const spotlightName = document.getElementById("spotlightName");
   const spotlightAction = document.getElementById("spotlightAction");
+  const tileRevealBackdrop = document.getElementById("tileRevealBackdrop");
+  const tileRevealLetter = document.getElementById("tileRevealLetter");
+  const tileRevealImage = document.getElementById("tileRevealImage");
+  const tileRevealName = document.getElementById("tileRevealName");
+  const tileRevealAction = document.getElementById("tileRevealAction");
+  let tileRevealTimeout;
 
   // PDF Modal
   const openPdfModalBtn = document.getElementById("openPdfModalBtn");
@@ -271,6 +277,23 @@
     return `${state.quietMode ? "🤫 Quiet Action: " : "🎉 Action: "}${chosen.text}`;
   }
 
+  function showTileReveal(tile) {
+    const colObj = COLUMNS.find((column) => column.key === tile.column);
+    tileRevealLetter.textContent = `COLUMN ${colObj ? colObj.label : tile.column}`;
+    tileRevealImage.src = tile.src;
+    tileRevealImage.alt = tile.name;
+    tileRevealName.textContent = tile.name;
+    tileRevealAction.textContent = state.quietMode ? "" : state.lastActionText;
+    tileRevealAction.hidden = state.quietMode;
+    tileRevealBackdrop.classList.add("open");
+    tileRevealBackdrop.setAttribute("aria-hidden", "false");
+    clearTimeout(tileRevealTimeout);
+    tileRevealTimeout = setTimeout(() => {
+      tileRevealBackdrop.classList.remove("open");
+      tileRevealBackdrop.setAttribute("aria-hidden", "true");
+    }, 5000);
+  }
+
   async function drawRandomTile() {
     const calledSet = new Set(state.calledCodes);
     const available = state.tiles.filter((t) => !calledSet.has(t.id));
@@ -280,6 +303,7 @@
     state.calledCodes.push(chosen.id);
     state.lastActionText = pickRandomAction();
     updateUI();
+    showTileReveal(chosen);
     await saveGameState();
   }
 
@@ -288,6 +312,8 @@
     if (idx === -1) {
       state.calledCodes.push(tileId);
       state.lastActionText = pickRandomAction();
+      const tile = state.tileMap.get(tileId);
+      if (tile) showTileReveal(tile);
     } else {
       state.calledCodes.splice(idx, 1);
     }

@@ -64,6 +64,15 @@
     <section class="board-grid" id="boardGrid" aria-label="5 by 10 JESUS Bingo Caller Grid"></section>
   </main>
 
+  <div class="tile-reveal-backdrop" id="tileRevealBackdrop" aria-hidden="true">
+    <section class="tile-reveal" aria-live="assertive" aria-atomic="true">
+      <span class="tile-reveal-letter" id="tileRevealLetter"></span>
+      <img class="tile-reveal-image" id="tileRevealImage" alt="" />
+      <h2 class="tile-reveal-name" id="tileRevealName"></h2>
+      <p class="tile-reveal-action" id="tileRevealAction"></p>
+    </section>
+  </div>
+
   <!-- Batch PDF Generator Modal -->
   <div class="modal-backdrop" id="pdfModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="pdfModalTitle">
     <div class="modal">
@@ -101,7 +110,7 @@
 
   <!-- Verify Card Modal -->
   <div class="modal-backdrop" id="verifyModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="verifyModalTitle">
-    <div class="modal">
+    <div class="modal verify-modal">
       <div class="modal-header">
         <h2 id="verifyModalTitle">Card # Verification</h2>
         <button class="close-x" id="closeVerifyModalBtn" aria-label="Close modal">&times;</button>
