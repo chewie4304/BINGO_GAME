@@ -1,0 +1,356 @@
+{
+  "title": "Christmas JESUS Bingo \u2014 50 Square Tiles",
+  "tile_size": 512,
+  "tiles": [
+    {
+      "column": "J",
+      "index": 1,
+      "id": "J_01",
+      "name": "Baby Jesus Manger",
+      "file": "J/J_01_baby_jesus_manger.png"
+    },
+    {
+      "column": "J",
+      "index": 2,
+      "id": "J_02",
+      "name": "Mary",
+      "file": "J/J_02_mary.png"
+    },
+    {
+      "column": "J",
+      "index": 3,
+      "id": "J_03",
+      "name": "Joseph",
+      "file": "J/J_03_joseph.png"
+    },
+    {
+      "column": "J",
+      "index": 4,
+      "id": "J_04",
+      "name": "Nativity Stable",
+      "file": "J/J_04_nativity_stable.png"
+    },
+    {
+      "column": "J",
+      "index": 5,
+      "id": "J_05",
+      "name": "Donkey",
+      "file": "J/J_05_donkey.png"
+    },
+    {
+      "column": "J",
+      "index": 6,
+      "id": "J_06",
+      "name": "Ox Cow",
+      "file": "J/J_06_ox_cow.png"
+    },
+    {
+      "column": "J",
+      "index": 7,
+      "id": "J_07",
+      "name": "Little Lamb",
+      "file": "J/J_07_little_lamb.png"
+    },
+    {
+      "column": "J",
+      "index": 8,
+      "id": "J_08",
+      "name": "Shepherd",
+      "file": "J/J_08_shepherd.png"
+    },
+    {
+      "column": "J",
+      "index": 9,
+      "id": "J_09",
+      "name": "Shepherds Crook",
+      "file": "J/J_09_shepherds_crook.png"
+    },
+    {
+      "column": "J",
+      "index": 10,
+      "id": "J_10",
+      "name": "Swaddling Cloths",
+      "file": "J/J_10_swaddling_cloths.png"
+    },
+    {
+      "column": "E",
+      "index": 1,
+      "id": "E_01",
+      "name": "Angel Trumpet",
+      "file": "E/E_01_angel_trumpet.png"
+    },
+    {
+      "column": "E",
+      "index": 2,
+      "id": "E_02",
+      "name": "Star Of Bethlehem",
+      "file": "E/E_02_star_of_bethlehem.png"
+    },
+    {
+      "column": "E",
+      "index": 3,
+      "id": "E_03",
+      "name": "Three Wise Men",
+      "file": "E/E_03_three_wise_men.png"
+    },
+    {
+      "column": "E",
+      "index": 4,
+      "id": "E_04",
+      "name": "Camel",
+      "file": "E/E_04_camel.png"
+    },
+    {
+      "column": "E",
+      "index": 5,
+      "id": "E_05",
+      "name": "Gold Chest",
+      "file": "E/E_05_gold_chest.png"
+    },
+    {
+      "column": "E",
+      "index": 6,
+      "id": "E_06",
+      "name": "Frankincense Censer",
+      "file": "E/E_06_frankincense_censer.png"
+    },
+    {
+      "column": "E",
+      "index": 7,
+      "id": "E_07",
+      "name": "Myrrh Jar",
+      "file": "E/E_07_myrrh_jar.png"
+    },
+    {
+      "column": "E",
+      "index": 8,
+      "id": "E_08",
+      "name": "Royal Crown",
+      "file": "E/E_08_royal_crown.png"
+    },
+    {
+      "column": "E",
+      "index": 9,
+      "id": "E_09",
+      "name": "Dove Of Peace",
+      "file": "E/E_09_dove_of_peace.png"
+    },
+    {
+      "column": "E",
+      "index": 10,
+      "id": "E_10",
+      "name": "Bethlehem Town",
+      "file": "E/E_10_bethlehem_town.png"
+    },
+    {
+      "column": "S1",
+      "index": 1,
+      "id": "S1_01",
+      "name": "Christmas Tree",
+      "file": "S1/S1_01_christmas_tree.png"
+    },
+    {
+      "column": "S1",
+      "index": 2,
+      "id": "S1_02",
+      "name": "Christmas Wreath",
+      "file": "S1/S1_02_christmas_wreath.png"
+    },
+    {
+      "column": "S1",
+      "index": 3,
+      "id": "S1_03",
+      "name": "Holly Berries",
+      "file": "S1/S1_03_holly_berries.png"
+    },
+    {
+      "column": "S1",
+      "index": 4,
+      "id": "S1_04",
+      "name": "Poinsettia",
+      "file": "S1/S1_04_poinsettia.png"
+    },
+    {
+      "column": "S1",
+      "index": 5,
+      "id": "S1_05",
+      "name": "Red Bow",
+      "file": "S1/S1_05_red_bow.png"
+    },
+    {
+      "column": "S1",
+      "index": 6,
+      "id": "S1_06",
+      "name": "Glass Ornament",
+      "file": "S1/S1_06_glass_ornament.png"
+    },
+    {
+      "column": "S1",
+      "index": 7,
+      "id": "S1_07",
+      "name": "Pine Garland",
+      "file": "S1/S1_07_pine_garland.png"
+    },
+    {
+      "column": "S1",
+      "index": 8,
+      "id": "S1_08",
+      "name": "Advent Candle",
+      "file": "S1/S1_08_advent_candle.png"
+    },
+    {
+      "column": "S1",
+      "index": 9,
+      "id": "S1_09",
+      "name": "Snowy Church",
+      "file": "S1/S1_09_snowy_church.png"
+    },
+    {
+      "column": "S1",
+      "index": 10,
+      "id": "S1_10",
+      "name": "Jingle Bells",
+      "file": "S1/S1_10_jingle_bells.png"
+    },
+    {
+      "column": "U",
+      "index": 1,
+      "id": "U_01",
+      "name": "Gingerbread Man",
+      "file": "U/U_01_gingerbread_man.png"
+    },
+    {
+      "column": "U",
+      "index": 2,
+      "id": "U_02",
+      "name": "Candy Cane",
+      "file": "U/U_02_candy_cane.png"
+    },
+    {
+      "column": "U",
+      "index": 3,
+      "id": "U_03",
+      "name": "Hot Cocoa",
+      "file": "U/U_03_hot_cocoa.png"
+    },
+    {
+      "column": "U",
+      "index": 4,
+      "id": "U_04",
+      "name": "Christmas Pudding",
+      "file": "U/U_04_christmas_pudding.png"
+    },
+    {
+      "column": "U",
+      "index": 5,
+      "id": "U_05",
+      "name": "Star Sugar Cookie",
+      "file": "U/U_05_star_sugar_cookie.png"
+    },
+    {
+      "column": "U",
+      "index": 6,
+      "id": "U_06",
+      "name": "Peppermint Swirl",
+      "file": "U/U_06_peppermint_swirl.png"
+    },
+    {
+      "column": "U",
+      "index": 7,
+      "id": "U_07",
+      "name": "Cozy Fireplace",
+      "file": "U/U_07_cozy_fireplace.png"
+    },
+    {
+      "column": "U",
+      "index": 8,
+      "id": "U_08",
+      "name": "Knit Mittens",
+      "file": "U/U_08_knit_mittens.png"
+    },
+    {
+      "column": "U",
+      "index": 9,
+      "id": "U_09",
+      "name": "Knit Scarf",
+      "file": "U/U_09_knit_scarf.png"
+    },
+    {
+      "column": "U",
+      "index": 10,
+      "id": "U_10",
+      "name": "Snow Globe",
+      "file": "U/U_10_snow_globe.png"
+    },
+    {
+      "column": "S2",
+      "index": 1,
+      "id": "S2_01",
+      "name": "Gift Box",
+      "file": "S2/S2_01_gift_box.png"
+    },
+    {
+      "column": "S2",
+      "index": 2,
+      "id": "S2_02",
+      "name": "Christmas Stocking",
+      "file": "S2/S2_02_christmas_stocking.png"
+    },
+    {
+      "column": "S2",
+      "index": 3,
+      "id": "S2_03",
+      "name": "Santa Hat",
+      "file": "S2/S2_03_santa_hat.png"
+    },
+    {
+      "column": "S2",
+      "index": 4,
+      "id": "S2_04",
+      "name": "Santa Sleigh",
+      "file": "S2/S2_04_santa_sleigh.png"
+    },
+    {
+      "column": "S2",
+      "index": 5,
+      "id": "S2_05",
+      "name": "Reindeer",
+      "file": "S2/S2_05_reindeer.png"
+    },
+    {
+      "column": "S2",
+      "index": 6,
+      "id": "S2_06",
+      "name": "Snowman",
+      "file": "S2/S2_06_snowman.png"
+    },
+    {
+      "column": "S2",
+      "index": 7,
+      "id": "S2_07",
+      "name": "Snowflake",
+      "file": "S2/S2_07_snowflake.png"
+    },
+    {
+      "column": "S2",
+      "index": 8,
+      "id": "S2_08",
+      "name": "Carolers",
+      "file": "S2/S2_08_carolers.png"
+    },
+    {
+      "column": "S2",
+      "index": 9,
+      "id": "S2_09",
+      "name": "Carol Songbook",
+      "file": "S2/S2_09_carol_songbook.png"
+    },
+    {
+      "column": "S2",
+      "index": 10,
+      "id": "S2_10",
+      "name": "Christmas Card",
+      "file": "S2/S2_10_christmas_card.png"
+    }
+  ]
+}

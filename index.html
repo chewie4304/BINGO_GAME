@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JESUS Christmas Bingo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <h1>🎄 JESUS Christmas Bingo</h1>
+      <span id="syncBadge" class="sync-badge">Local Mode</span>
+    </div>
+
+    <div class="topbar-controls">
+      <label class="toggle-pill" title="Show calm, quiet-friendly prompts only">
+        <input type="checkbox" id="quietToggle" />
+        <span>🤫 Quiet Mode</span>
+      </label>
+
+      <div class="verify-inline">
+        <input type="number" id="verifyInput" min="1" placeholder="Card #" aria-label="Card number to verify" />
+        <button class="btn btn-gold" id="verifyBtn">Verify</button>
+      </div>
+
+      <button class="btn btn-ghost" id="undoBtn" disabled>↩ Undo</button>
+      <button class="btn btn-ghost" id="resetBtn">🔄 New Game</button>
+      <button class="btn btn-primary" id="openPdfModalBtn">🖨️ Print Boards (PDF)</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Spotlight & Draw Controls -->
+    <section class="spotlight-panel">
+      <div class="current-draw">
+        <div class="spotlight-img-wrap" id="spotlightImgWrap">
+          <span class="spotlight-placeholder">⭐</span>
+        </div>
+        <div class="spotlight-info">
+          <span class="letter-pill" id="spotlightLetter">READY</span>
+          <h2 class="spotlight-title" id="spotlightName">Press "Draw Random Tile" to begin!</h2>
+          <div class="action-box" id="spotlightAction">
+            Fun classroom action prompts will appear here on each draw.
+          </div>
+        </div>
+      </div>
+
+      <div class="draw-controls">
+        <div class="draw-main-row">
+          <span class="remaining-badge" id="remainingBadge">50 / 50 left</span>
+          <button class="btn btn-primary draw-btn-lg" id="drawBtn">🎲 Draw Random Tile</button>
+        </div>
+        <div class="history-strip" id="historyStrip">
+          <span class="history-label">Last Called:</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5x10 Caller Grid -->
+    <section class="board-grid" id="boardGrid" aria-label="5 by 10 JESUS Bingo Caller Grid"></section>
+  </main>
+
+  <!-- Batch PDF Generator Modal -->
+  <div class="modal-backdrop" id="pdfModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="pdfModalTitle">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="pdfModalTitle">🖨️ Generate Printable Boards (PDF)</h2>
+        <button class="close-x" id="closePdfModalBtn" aria-label="Close modal">&times;</button>
+      </div>
+
+      <div class="form-row">
+        <label for="boardCountInput">Number of student boards to generate (1–200):</label>
+        <input type="number" id="boardCountInput" min="1" max="200" value="25" />
+      </div>
+
+      <div class="form-row">
+        <label for="cardsPerPageSelect">Layout:</label>
+        <select id="cardsPerPageSelect">
+          <option value="1">1 large card per page (Letter)</option>
+          <option value="2" selected>2 cards per page (saves paper)</option>
+        </select>
+      </div>
+
+      <label class="checkbox-row">
+        <input type="checkbox" id="freeSpaceCheckbox" checked />
+        <span>Include center "FREE" star space (recommended)</span>
+      </label>
+
+      <p id="pdfProgressText" style="margin:0; font-size:0.88rem; color:var(--muted);"></p>
+
+      <div style="display:flex; justify-content:flex-end; gap:10px;">
+        <button class="btn btn-outline" id="cancelPdfBtn">Cancel</button>
+        <button class="btn btn-primary" id="generatePdfBtn">Download PDF</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Verify Card Modal -->
+  <div class="modal-backdrop" id="verifyModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="verifyModalTitle">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="verifyModalTitle">Card # Verification</h2>
+        <button class="close-x" id="closeVerifyModalBtn" aria-label="Close modal">&times;</button>
+      </div>
+      <div id="verifyStatus" class="verify-status"></div>
+      <div id="miniCardGrid" class="mini-card-grid"></div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.2/dist/jspdf.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
